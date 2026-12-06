@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.env
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+*.zip
+tmdb_5000_movies.csv
