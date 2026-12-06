@@ -68,7 +68,7 @@ Then open the local URL printed by Streamlit, normally `http://localhost:8501`.
 
 ## GitHub
 
-GitHub repository URL: **NOT CREATED YET**
+GitHub repository URL: https://github.com/Anurish/movie-recommendation
 
 ## Render deployment
 
@@ -93,7 +93,7 @@ The app downloads the real CSV during startup when it is absent. To avoid startu
 | 4. Cosine similarity | PASS - complete float32 similarity matrix |
 | 5. Recommendation function | PASS - tested with three movies and invalid inputs |
 | 6. Streamlit application | PASS - tested locally in a browser at `http://127.0.0.1:8501` |
-| 7. GitHub setup | BLOCKED - GitHub CLI absent and external publishing requires approval |
+| 7. GitHub setup | PASS - repository created and source pushed |
 | 8. Render deployment | BLOCKED - external account/deployment requires approval |
 | 9. Final validation | BLOCKED - deployed URL and deployed testing are not available |
 
