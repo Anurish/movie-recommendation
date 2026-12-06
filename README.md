@@ -72,7 +72,7 @@ GitHub repository URL: https://github.com/Anurish/movie-recommendation
 
 ## Render deployment
 
-Render deployment URL: **NOT DEPLOYED YET**
+Render deployment URL: https://movie-recommendation-y0fk.onrender.com
 
 Recommended Render configuration:
 
@@ -94,8 +94,8 @@ The app downloads the real CSV during startup when it is absent. To avoid startu
 | 5. Recommendation function | PASS - tested with three movies and invalid inputs |
 | 6. Streamlit application | PASS - tested locally in a browser at `http://127.0.0.1:8501` |
 | 7. GitHub setup | PASS - repository created and source pushed |
-| 8. Render deployment | BLOCKED - external account/deployment requires approval |
-| 9. Final validation | BLOCKED - deployed URL and deployed testing are not available |
+| 8. Render deployment | PASS - free web service is live on Render |
+| 9. Final validation | PASS - deployed app loaded and three movies were tested in browser |
 
 ## Actual local test results
 
@@ -106,6 +106,7 @@ The app downloads the real CSV during startup when it is absent. To avoid startu
 | Titanic | Captain Phillips (0.2255), Ghost Ship (0.2137), Poseidon (0.2101), Triangle (0.2073), Romance & Cigarettes (0.1870) |
 
 The selected movie was absent from each result list. Invalid names and invalid `top_n` values returned an empty list. The same three movies were tested through the local Streamlit browser interface.
+The deployed app was tested through the public Render URL for Avatar, The Dark Knight, and Titanic. The same recommendation lists and similarity values were returned, with no selected movie appearing in its own recommendations.
 
 ## Known limitations
 
